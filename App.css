@@ -1,0 +1,35 @@
+body {
+  background: #f4f4f4;
+}
+
+.container {
+  width: 420px;
+  margin: auto;
+  text-align: center;
+  font-family: Arial;
+}
+
+.inputBox input {
+  padding: 8px;
+  width: 65%;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
